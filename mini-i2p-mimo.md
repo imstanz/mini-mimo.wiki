@@ -35,5 +35,5 @@ Gparted, Bleachbit, qterminal, and a few "Standard System Utilities".
 = miyoisomix.i2p {accessable via i2p network}  
 = tracker2.postman.i2p {also, via i2p network}  
 = Using OnionShare: To share the iso,  
-from my published: ".onion - web-page" -  using your Tor Browser!  
-= pcloud: Link to both the iso & shasum
+from [".onion - web-page"](http://we3o2t4kusvbvjbhrkx6e54j3o3vi7clcunw6vdc5hm2y2mqhfz3kuid.onion/) -  using your Tor Browser!  
+= pcloud: Link to [both the iso & shasum](https://my.pcloud.com/publin/show?code=kZz8v5kZytadEcShXBbN4v5bpYtoOJJamngX)
