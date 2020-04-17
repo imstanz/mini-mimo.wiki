@@ -1,5 +1,5 @@
 ### Welcome to the mini-mimo wiki!  
-mini-mimo ~ translation: "Minimal = Made-It-My-Own".  
+mini-mimo ~ translation: _"Minimal = Made-It-My-Own"_.  
 So far, mini-mimo comes in 2 flavors...  
 [mini-i2p-mimo](mini-i2p-mimo)  
 [mini-p2p-mimo](mini-p2p-mimo)  
@@ -14,7 +14,7 @@ changes to your current Operating System or Hard-drive.
 If you do like it - then you can install it, while it's running - 
 with the included “RefractaInstaller”!
 
-mini-mimo's, are built - with our privacy and anonymity considered, by  pre-installing  applications that use encryption, the Tor network, or the i2p network, to also securely
+mini-mimo's, are built - with our privacy and anonymity considered, by  pre-installing  applications that use encryption, the Tor network, or the i2p network, to securely
 and anonymously share files, video, voice, and more.
 
 ### Download locations:
