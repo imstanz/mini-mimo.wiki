@@ -28,6 +28,7 @@ Gparted, Bleachbit, qterminal, and a few "Standard System Utilities".
 
 **Download locations:**  
 *  miyoisomix.i2p (accessible only thru the i2p network)
-*  Using [OnionShare:](https://github.com/micahflee/onionshare/wiki) To share the iso, from my published: [".onion' web-page"](http://we3o2t4kusvbvjbhrkx6e54j3o3vi7clcunw6vdc5hm2y2mqhfz3kuid.onion/),  
+*  Using [OnionShare:](https://github.com/micahflee/onionshare/wiki) To share the iso, from my published:  
+[".onion' web-page"](http://we3o2t4kusvbvjbhrkx6e54j3o3vi7clcunw6vdc5hm2y2mqhfz3kuid.onion/),
 using your [Tor Browser](https://www.torproject.org/)!
 *  pcloud: [Link to both the iso & shasum](https://my.pcloud.com/publink/show?code=kZz8v5kZytadEcShXBbN4v5bpYtoOJJamngX)
