@@ -1,7 +1,7 @@
-**mini-p2p-mimo ~  
+**mini-p2p-mimo_3.0 ~  
 _translation: "Minimal + peer2peer = Made-It-My-Own"._**
 
-mini-p2p-mimo, is built - with your privacy and anonymity considered,  
+mini-p2p-mimo_3.0, is built - with your privacy and anonymity considered,  
 by pre-installing applications that use encryption, with the Tor network,  
 to securely and anonymously share files, video, voice, and more ~  
 while surfing the public web.
