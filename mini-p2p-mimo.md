@@ -36,7 +36,8 @@ Refractasnapshot: A tool to create a live-CD from the running system.
 Xterm, Gparted, Bleachbit, and a few, other "Standard System Utilities".  
 
 **Download locations:**
-= miyoisomix.i2p (yes, only accessible via the i2p network!)  
-= Using OnionShare: To share the iso,  
-from [my published: ".onion' web-page"](http://we3o2t4kusvbvjbhrkx6e54j3o3vi7clcunw6vdc5hm2y2mqhfz3kuid.onion/) - using your Tor Browser!  
-= pcloud: Link to [both the iso & shasums](https://my.pcloud.com/publink/show?code=kZbbILkZjDUWzeYwhXXd25wMCDbh24o83o0X): ( access via regular-web )
+* miyoisomix.i2p (yes, only accessible via the i2p network!)  
+*  Using [OnionShare:](https://github.com/micahflee/onionshare/wiki) To share the iso, from my published:  
+[".onion' web-page"](http://we3o2t4kusvbvjbhrkx6e54j3o3vi7clcunw6vdc5hm2y2mqhfz3kuid.onion/),
+using your [Tor Browser](https://www.torproject.org/)!
+* pcloud: Link to [both the iso & shasums](https://my.pcloud.com/publink/show?code=kZbbILkZjDUWzeYwhXXd25wMCDbh24o83o0X): ( access via regular-web )
