@@ -1,14 +1,8 @@
-**mini-p2p-mimo ~ translation: "Minimal + peer2peer = Made-It-My-Own".**
-
-“mini-p2p-mimo, is live media (created with refractasnapshot),  
-and is easy to boot into, and start programs to test it all out!  
-Boot from a cd or usb, it will run mini-p2p-mimo_3.0, without making  
-'any' changes to your current Operating System or Hard-drive.  
-If you do like it - then you can install it, while it's running -  
-with the included “RefractaInstaller”!
+**mini-p2p-mimo ~  
+_translation: "Minimal + peer2peer = Made-It-My-Own"._**
 
 mini-p2p-mimo, is built - with your privacy and anonymity considered,  
-by pre-installing applications that use encryption, the Tor network,  
+by pre-installing applications that use encryption, with the Tor network,  
 to securely and anonymously share files, video, voice, and more ~  
 while surfing the public web.
 
