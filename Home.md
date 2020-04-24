@@ -1,6 +1,9 @@
 ![My Logo](https://i.postimg.cc/sQMBjYmB/done-logo.png)
 ### Welcome to the mini-mimo wiki!  
 mini-mimo ~ translation: _"Minimal = Made-It-My-Own"_.  
+
+***
+
 So far, mini-mimo comes in 2 flavors...  
 [mini-i2p-mimo](mini-i2p-mimo)  
 [mini-p2p-mimo](mini-p2p-mimo)  
@@ -23,7 +26,7 @@ _**To upgrade OnionShare v1.3.2-1 -to- v2.2-1, visit the mini-i2p-mimo page.**_
 > _**For those requesting the 2.1 stable mimo releases, For now, I can only serve
 > them using OnionShare (and your Tor browser) and on the i2p network.**_
 
-### Download 3.0-mino locations:
+### Download 3.0-mimo locations:
 *  miyoisomix.i2p (accessible only thru the i2p network)
 *  Using [OnionShare:](https://github.com/micahflee/onionshare/wiki) To share the iso,  
 from my published: [".onion' web-page"](http://we3o2t4kusvbvjbhrkx6e54j3o3vi7clcunw6vdc5hm2y2mqhfz3kuid.onion/),
