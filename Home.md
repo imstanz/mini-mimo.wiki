@@ -2,8 +2,6 @@
 ### Welcome to the mini-mimo wiki!  
 mini-mimo ~ translation: _"Minimal = Made-It-My-Own"_.  
 
-***
-
 So far, mini-mimo comes in 2 flavors...  
 [mini-i2p-mimo](mini-i2p-mimo)  
 [mini-p2p-mimo](mini-p2p-mimo)  
