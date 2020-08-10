@@ -1,6 +1,8 @@
 **mini-p2p-mimo_3.0 ~  
 _translation: "Minimal + peer2peer = Made-It-My-Own"._**
 
+**mini-mimo will be leaving github soon!**
+
 mini-p2p-mimo_3.0, is built - with your privacy and anonymity considered,  
 by pre-installing applications that use encryption, with the Tor network,  
 to securely and anonymously share files, video, voice, and more ~  
@@ -40,4 +42,3 @@ Xterm, Gparted, Bleachbit, and a few, other "Standard System Utilities".
 *  Using [OnionShare:](https://github.com/micahflee/onionshare/wiki) To share the iso, from my published:  
 [".onion' web-page"](http://we3o2t4kusvbvjbhrkx6e54j3o3vi7clcunw6vdc5hm2y2mqhfz3kuid.onion/),
 using your [Tor Browser](https://www.torproject.org/)!
-* pcloud: Link to [both the iso & shasums](https://my.pcloud.com/publink/show?code=kZbbILkZjDUWzeYwhXXd25wMCDbh24o83o0X): ( access via regular-web )
