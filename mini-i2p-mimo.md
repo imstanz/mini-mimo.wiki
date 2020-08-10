@@ -1,6 +1,8 @@
 **mini-i2p-mimo_3.0 ~  
 _translation: "Minimal + peer2peer = Made-It-My-Own"._**
 
+**mini-mimo will be leaving github soon!**
+
 mini-i2p-mimo, is built with your privacy and anonymity considered, by way of installing  software that helps us accomplish that, as much as possible - while surfing the web.  
 The pre-installed i2p router, is that kind of software.
 
@@ -53,4 +55,3 @@ Post any issues here, or send a email.
 *  Using [OnionShare:](https://github.com/micahflee/onionshare/wiki) To share the iso, from my published:  
 [".onion' web-page"](http://we3o2t4kusvbvjbhrkx6e54j3o3vi7clcunw6vdc5hm2y2mqhfz3kuid.onion/),
 using your [Tor Browser](https://www.torproject.org/)!
-*  pcloud: [Link to both the iso & shasum](https://my.pcloud.com/publink/show?code=kZz8v5kZytadEcShXBbN4v5bpYtoOJJamngX)
